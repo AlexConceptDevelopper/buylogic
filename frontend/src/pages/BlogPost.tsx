@@ -1,4 +1,4 @@
-import { useParams, Link } from "react-router-dom";
+import { useParams, Link, Navigate } from "react-router-dom";
 import { Helmet } from "react-helmet";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
@@ -7,7 +7,37 @@ import { articles } from "../data/articles";
 export default function BlogPost() {
   const { slug } = useParams<{ slug: string }>();
 
+  // 1. Redirections automatiques des anciens slugs vers les nouveaux
+  if (slug === "calculer-stock-securite-fournisseur-rupture") {
+    return <Navigate to="/blog/calculer-stock-securite-fournisseur" replace />;
+  }
+  if (slug === "fournisseur-fiable-indicateur-otif-pme") {
+    return (
+      <Navigate
+        to="/blog/mesurer-performance-fournisseur-indicateur-otif-pme"
+        replace
+      />
+    );
+  }
+
   const article = articles.find((a) => a.slug === slug);
+
+  // Cas où l'article n'existe pas vraiment
+  if (!article) {
+    return (
+      <div className="min-h-screen bg-slate-950 text-white flex flex-col items-center justify-center">
+        <Helmet>
+          <title>Article introuvable | BuyLogic</title>
+        </Helmet>
+        <h1 className="text-2xl font-bold mb-4">
+          Oups, cet article n'existe pas.
+        </h1>
+        <Link to="/blog" className="text-cyan-400 hover:underline">
+          &larr; Retourner au blog
+        </Link>
+      </div>
+    );
+  }
 
   // Cas où l'article n'existe pas
   if (!article) {
@@ -28,7 +58,7 @@ export default function BlogPost() {
 
   // URLs absolues avec www et l'image spécifique de l'article en cours
   const currentUrl = `https://www.buylogic.fr/blog/${article.slug}`;
-  const ogImage = `https://www.buylogic.fr/illustrations/${article.slug}.jpg`; 
+  const ogImage = `https://www.buylogic.fr/illustrations/${article.slug}.jpg`;
 
   const encodedTitle = encodeURIComponent(article.title);
   const encodedUrl = encodeURIComponent(currentUrl);
