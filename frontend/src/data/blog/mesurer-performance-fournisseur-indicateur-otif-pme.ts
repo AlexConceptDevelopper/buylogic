@@ -53,7 +53,7 @@ export const article: Article = {
 
     <ol class="list-decimal pl-6 space-y-2 text-slate-300">
       <li><strong>Obtenir des compensations :</strong> Négocier le remboursement des frais de transport ou des remises de fin d'année (RFA) en cas de sous-performance avérée.</li>
-      <li><strong>Optimiser vos stocks tampons :</strong> Si un fournisseur a un OTIF de 98 %, vous pouvez réduire votre stock de sécurité. S'il stagne à 75 %, vous devez sur-stocker. Pour ajuster vos calculs, consultez notre guide sur le <a href="/blog/calculer-son-stock-de-securite-fournisseur" style="color: #38bdf8; text-decoration: underline;">calcul du stock de sécurité fournisseur</a>.</li>
+      <li><strong>Optimiser vos stocks tampons :</strong> Si un fournisseur a un OTIF de 98 %, vous pouvez réduire votre stock de sécurité. S'il stagne à 75 %, vous devez sur-stocker. Pour ajuster vos calculs, consultez notre guide sur le <a href="/blog/calculer-stock-securite-fournisseur" style="color: #38bdf8; text-decoration: underline;">calcul du stock de sécurité fournisseur</a>.</li>
       <li><strong>Activer la mise en concurrence :</strong> Basculer une partie de vos volumes vers un fournisseur secondaire (stratégie du dual-sourcing).</li>
     </ol>
 
