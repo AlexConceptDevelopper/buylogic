@@ -1,12 +1,11 @@
 package com.buylogic.service;
 
-import org.springframework.beans.factory.annotation.Value;
-import org.springframework.http.*;
-import org.springframework.stereotype.Service;
-import org.springframework.web.client.RestTemplate;
-
 import com.buylogic.model.Company;
 import com.buylogic.repository.global.CompanyRepository;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.http.MediaType;
+import org.springframework.stereotype.Service;
+import org.springframework.web.client.RestClient;
 
 import java.util.Base64;
 import java.util.List;
@@ -15,21 +14,35 @@ import java.util.Map;
 @Service
 public class EmailService {
 
-    @Value("${app.frontend.url}")
-    private String frontendUrl;
-
-    @Value("${app.mail.from}")
-    private String fromEmail;
-
-    @Value("${brevo.api.key:}")
-    private String brevoApiKey;
+    private static final String BREVO_SMTP_URL = "https://api.brevo.com/v3/smtp/email";
 
     private final CompanyRepository companyRepository;
+    private final RestClient restClient;
+    private final String frontendUrl;
+    private final String fromEmail;
+    private final String brevoApiKey;
 
-    private final RestTemplate restTemplate = new RestTemplate();
-
-    public EmailService(CompanyRepository companyRepository) {
+    public EmailService(
+            CompanyRepository companyRepository,
+            RestClient.Builder restClientBuilder,
+            @Value("${app.frontend.url}") String frontendUrl,
+            @Value("${app.mail.from}") String fromEmail,
+            @Value("${brevo.api.key:}") String brevoApiKey) {
         this.companyRepository = companyRepository;
+        this.restClient = restClientBuilder.build();
+        this.frontendUrl = frontendUrl;
+        this.fromEmail = fromEmail;
+        this.brevoApiKey = brevoApiKey;
+    }
+
+    private void postBrevoEmail(Map<String, Object> emailPayload) {
+        restClient.post()
+                .uri(BREVO_SMTP_URL)
+                .contentType(MediaType.APPLICATION_JSON)
+                .header("api-key", brevoApiKey)
+                .body(emailPayload)
+                .retrieve()
+                .toBodilessEntity();
     }
 
     /**
@@ -44,7 +57,6 @@ public class EmailService {
             String attachmentName,
             Integer companyId) {
         try {
-            // Récupération de l'entreprise par son ID pour le nom et le logo
             String companyName = "BuyLogic";
             String logoUrl = null;
 
@@ -58,14 +70,13 @@ public class EmailService {
                 }
             }
 
-            // Construction du contenu HTML pour afficher le logo et le corps formaté
             StringBuilder htmlBuilder = new StringBuilder();
             htmlBuilder.append("<!DOCTYPE html><html><body style=\"font-family: Arial, sans-serif; color: #333; padding: 20px;\">");
 
             if (logoUrl != null && !logoUrl.isBlank()) {
                 htmlBuilder.append("<div style=\"margin-bottom: 20px;\">")
-                           .append("<img src=\"").append(logoUrl).append("\" alt=\"").append(companyName).append("\" style=\"max-height: 60px; width: auto;\" />")
-                           .append("</div>");
+                        .append("<img src=\"").append(logoUrl).append("\" alt=\"").append(companyName).append("\" style=\"max-height: 60px; width: auto;\" />")
+                        .append("</div>");
             }
 
             if (body != null) {
@@ -77,13 +88,6 @@ public class EmailService {
             htmlBuilder.append("</body></html>");
 
             String htmlContent = htmlBuilder.toString();
-            String url = "https://api.brevo.com/v3/smtp/email";
-
-            HttpHeaders headers = new HttpHeaders();
-            headers.setContentType(MediaType.APPLICATION_JSON);
-            headers.set("api-key", brevoApiKey);
-
-            // Encodage du PDF en Base64 exigé par l'API Brevo pour les pièces jointes
             String base64Pdf = Base64.getEncoder().encodeToString(pdfBytes);
 
             Map<String, Object> emailPayload = Map.of(
@@ -93,11 +97,11 @@ public class EmailService {
                     "htmlContent", htmlContent,
                     "attachment", List.of(Map.of(
                             "content", base64Pdf,
-                            "name", attachmentName)));
+                            "name", attachmentName
+                    ))
+            );
 
-            HttpEntity<Map<String, Object>> entity = new HttpEntity<>(emailPayload, headers);
-
-            restTemplate.postForEntity(url, entity, String.class);
+            postBrevoEmail(emailPayload);
         } catch (Exception e) {
             e.printStackTrace();
             throw new RuntimeException("Échec de l'envoi de l'e-mail avec pièce jointe : " + subject, e);
@@ -136,21 +140,14 @@ public class EmailService {
                 .formatted(resetUrl, resetUrl, resetUrl);
 
         try {
-            String url = "https://api.brevo.com/v3/smtp/email";
-
-            HttpHeaders headers = new HttpHeaders();
-            headers.setContentType(MediaType.APPLICATION_JSON);
-            headers.set("api-key", brevoApiKey);
-
             Map<String, Object> emailPayload = Map.of(
                     "sender", Map.of("email", fromEmail, "name", "BuyLogic"),
                     "to", List.of(Map.of("email", to)),
                     "subject", subject,
-                    "htmlContent", htmlBody);
+                    "htmlContent", htmlBody
+            );
 
-            HttpEntity<Map<String, Object>> entity = new HttpEntity<>(emailPayload, headers);
-
-            restTemplate.postForEntity(url, entity, String.class);
+            postBrevoEmail(emailPayload);
         } catch (Exception e) {
             e.printStackTrace();
             throw new RuntimeException("Échec de l'envoi de l'e-mail de réinitialisation", e);
@@ -189,20 +186,14 @@ public class EmailService {
                 .formatted(verifyUrl, verifyUrl, verifyUrl);
 
         try {
-            String url = "https://api.brevo.com/v3/smtp/email";
-
-            HttpHeaders headers = new HttpHeaders();
-            headers.setContentType(MediaType.APPLICATION_JSON);
-            headers.set("api-key", brevoApiKey);
-
             Map<String, Object> emailPayload = Map.of(
                     "sender", Map.of("email", fromEmail, "name", "BuyLogic"),
                     "to", List.of(Map.of("email", to)),
                     "subject", subject,
-                    "htmlContent", htmlBody);
+                    "htmlContent", htmlBody
+            );
 
-            HttpEntity<Map<String, Object>> entity = new HttpEntity<>(emailPayload, headers);
-            restTemplate.postForEntity(url, entity, String.class);
+            postBrevoEmail(emailPayload);
         } catch (Exception e) {
             e.printStackTrace();
             throw new RuntimeException("Échec de l'envoi de l'e-mail de vérification", e);

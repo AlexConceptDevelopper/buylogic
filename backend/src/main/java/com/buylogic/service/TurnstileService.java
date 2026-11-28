@@ -2,19 +2,23 @@ package com.buylogic.service;
 
 import com.buylogic.config.CloudflareProperties;
 import com.fasterxml.jackson.annotation.JsonProperty;
+import org.springframework.http.MediaType;
 import org.springframework.stereotype.Service;
 import org.springframework.util.LinkedMultiValueMap;
 import org.springframework.util.MultiValueMap;
-import org.springframework.web.client.RestTemplate;
+import org.springframework.web.client.RestClient;
 
 @Service
 public class TurnstileService {
 
     private final CloudflareProperties cloudflareProperties;
-    private final RestTemplate restTemplate = new RestTemplate();
+    private final RestClient restClient;
 
-    public TurnstileService(CloudflareProperties cloudflareProperties) {
+    public TurnstileService(
+            CloudflareProperties cloudflareProperties,
+            RestClient.Builder restClientBuilder) {
         this.cloudflareProperties = cloudflareProperties;
+        this.restClient = restClientBuilder.build();
     }
 
     public record TurnstileResponse(
@@ -32,10 +36,13 @@ public class TurnstileService {
         requestBody.add("response", token);
 
         try {
-            TurnstileResponse response = restTemplate.postForObject(
-                    cloudflareProperties.getUrl(),
-                    requestBody,
-                    TurnstileResponse.class);
+            TurnstileResponse response = restClient.post()
+                    .uri(cloudflareProperties.getUrl())
+                    .contentType(MediaType.APPLICATION_FORM_URLENCODED)
+                    .body(requestBody)
+                    .retrieve()
+                    .body(TurnstileResponse.class);
+
             return response != null && response.success();
         } catch (Exception e) {
             return false;

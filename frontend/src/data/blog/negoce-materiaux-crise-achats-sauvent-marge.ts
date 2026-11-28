@@ -8,60 +8,75 @@ export const article: Article = {
   readTime: "8 min de lecture",
   date: "24 Novembre 2026",
   description:
-    "Face au ralentissement du BTP, la course au volume de vente est une impasse. Découvrez la méthode complète pour redresser la rentabilité d'un négoce de matériaux par le pilotage des achats.",
+    "Face au ralentissement du BTP, la course au volume de vente est une impasse. Méthode complète pour préserver la marge d'un négoce de matériaux par le pilotage des achats.",
   content: `
-    <p class="lead">Dans le secteur du négoce de matériaux, le constat est sans appel : coup de frein sur la construction neuve, chantiers de rénovation décalés, et trésorerie des artisans sous tension. Face à cette baisse d'activité, le réflexe historique des directions commerciales est presque toujours le même : brader les prix, accorder des remises hors-barème et courir après le moindre devis pour "faire du volume".</p>
+    <p class="lead">Dans le secteur du négoce de matériaux, le constat est souvent sans appel : ralentissement sur la construction neuve, chantiers décalés et trésorerie des artisans sous tension. Face à cette baisse d'activité, le réflexe classique est de baisser les prix ou d'accorder des remises exceptionnelles pour tenter de faire du volume.</p>
 
-    <p>C'est une erreur stratégique majeure. Vendre à marge dégradée dans un marché en contraction ne fait qu'accélérer l'érosion de votre trésorerie. Quand vous ne maîtrisez plus la demande finale ni vos volumes de vente, la seule variable sur laquelle vous gardez un contrôle direct et immédiat est le <strong>coût de revient de vos marchandises achetées</strong>. En temps de crise, le salut du négoce ne vient plus de la force de vente, mais de la rigueur des achats.</p>
+    <p>C'est une approche risquée. Vendre à marge réduite sur un marché tendu fragilise vite la trésorerie. Quand vous ne maîtrisez pas la demande globale ni les volumes, la seule variable sur laquelle vous gardez un levier direct est le <strong>coût de revient et le pilotage de vos achats</strong>.</p>
 
-    <!-- Illustration intégrée directement -->
     <div class="my-8 rounded-2xl overflow-hidden border border-white/10 bg-slate-900/50 p-4">
       <img src="/illustrations/negoce-crise-achats.jpg" alt="Optimisation des achats dans un négoce de matériaux en période de crise" class="w-full h-auto rounded-xl object-cover" />
-      <p class="text-xs text-slate-400 text-center mt-3">Quand les volumes de vente chutent, chaque point de marge négocié à l'achat alimente directement votre résultat net.</p>
+      <p class="text-xs text-slate-400 text-center mt-3">Quand les volumes de vente ralentissent, chaque écart évité à l'achat et chaque stock maîtrisé pèse directement sur la marge.</p>
     </div>
 
-    <h2 class="text-2xl font-bold text-white mt-8 mb-4">1. L'illusion du volume : pourquoi la guerre des prix à la vente est suicidaire</h2>
-    <p>Accorder 5% ou 10% de remise supplémentaire à un artisan pour remporter une commande de gros œuvre peut sembler indolore sur le moment. Pourtant, le calcul financier est implacable :</p>
+    <h2 class="text-2xl font-bold text-white mt-8 mb-4">1. L'illusion du volume : pourquoi la guerre des prix à la vente est piégeuse</h2>
+    <p>Accorder quelques points de remise supplémentaires à la vente pour décrocher une commande peut sembler anodin sur le coup, mais l'impact sur la marge est rapide :</p>
     <ul class="list-disc pl-6 space-y-2 my-4">
-      <li><strong>Le piège de la compensation :</strong> Si votre marge brute habituelle est de 25%, une baisse de prix de 5% exige de vendre <strong>25% de volume en plus</strong> uniquement pour maintenir le même niveau de marge en Euros. Dans un marché BTP qui tourne au ralenti, ce volume supplémentaire n'existe tout simplement pas.</li>
-      <li><strong>La destruction de la valeur perçue :</strong> En habituant vos clients récurrents à des rabais exceptionnels, vous créez un précédent dont il sera impossible de sortir au retour de la reprise. Vous dévalorisez votre stock et vos services associés (logistique de chantier, déchargement grue, conseils techniques).</li>
+      <li><strong>L'effet de compensation :</strong> plus votre marge brute de départ est serrée, plus il faut vendre de volume supplémentaire juste pour compenser une baisse de prix — un volume difficile à aller chercher quand le marché ralentit.</li>
+      <li><strong>La dévalorisation de l'offre :</strong> multiplier les rabais ponctuels habitue les clients à négocier systématiquement et rend plus difficile le retour à des conditions normales dès que l'activité repart.</li>
     </ul>
 
-    <p>Pour éviter que ces pertes de marge ne se propagent, veillez également à éliminer les dépenses sauvages en interne en consultant notre guide sur la <a href="/blog/achats-sauvages-maverick-buying-pme" class="text-cyan-400 hover:underline font-medium">lutte contre le Maverick Buying en PME</a>.</p>
+    <p>En parallèle, limitez les achats dispersés ou hors cadre en interne grâce à notre guide sur la <a href="/blog/stopper-maverick-buying-achats-sauvages-pme" style="color: #38bdf8; text-decoration: underline;">lutte contre le Maverick Buying et les achats sauvages en PME</a>.</p>
 
-    <h2 class="text-2xl font-bold text-white mt-8 mb-4">2. Réouvrir les négociations industrielles : sortir du statut de "passif"</h2>
-    <p>Tout comme vous subissez le ralentissement de vos clients artisans, vos propres fournisseurs (industriels du ciment, fabricants de plaques de plâtre, usines d'isolants) voient leurs lignes de production tourner au ralenti et leurs parcs se remplir.</p>
-    <p>C'est le moment d'inverser le rapport de force et de renégocier proactivement vos conditions d'approvisionnement :</p>
+    <h2 class="text-2xl font-bold text-white mt-8 mb-4">2. Structurer les relations fournisseurs : sortir de la posture subie</h2>
+    <p>Quand l'activité ralentit chez vos clients, vos fournisseurs ressentent eux aussi les variations de commandes et de délais. C'est le bon moment pour piloter vos approvisionnements avec des faits plutôt qu'à l'aveugle :</p>
     <ul class="list-disc pl-6 space-y-2 my-4">
-      <li><strong>Remises de Fin d'Année (RFA) et paliers ajustés :</strong> N'attendez pas la fin d'exercice pour constater que vous ne franchirez pas les seuils de volume historiques. Négociez dès maintenant le lissage des paliers de RFA pour ne pas perdre vos primes de fin d'année.</li>
-      <li><strong>Rachat de stocks et opportunités de déstockage :</strong> Proposez à vos fournisseurs majeurs d'absorber leurs surstocks de fabrication en contrepartie d'une remise immédiate très agressive (net-net).</li>
-      <li><strong>Mise en concurrence sélective :</strong> Si un fabricant historique refuse toute concession tarifaire dans cette période tendue, sourcez des alternatives équivalentes sur les gammes standards pour remettre de la pression sur les prix. Pensez à vérifier la fiabilité de vos nouveaux partenaires en mesurant leur <a href="/blog/fournisseur-fiable-indicateur-otif-pme" class="text-cyan-400 hover:underline font-medium">taux de service OTIF</a>.</li>
+      <li><strong>Suivre les conditions et remises :</strong> anticipez les fins de période et vérifiez la cohérence des tarifs, remises et conditions de livraison sur vos commandes.</li>
+      <li><strong>Éviter les achats opportunistes mal calibrés :</strong> une remise apparente n'est rentable que si la marchandise s'écoule sans bloquer la trésorerie ni s'abîmer.</li>
+      <li><strong>Évaluer la fiabilité réelle :</strong> croisez vos commandes et réceptions avec l'<a href="/blog/mesurer-performance-fournisseur-indicateur-otif-pme" style="color: #38bdf8; text-decoration: underline;">indicateur de performance fournisseur OTIF</a> pour repérer les retards et livraisons partielles.</li>
     </ul>
 
-    <h2 class="text-2xl font-bold text-white mt-8 mb-4">3. Chasser l'argent dormant : réaligner le stock et le BFR</h2>
-    <p>Un parc de matériaux surchargé est un double poison : il immobilise votre trésorerie au pire moment et génère de la casse ou de la détérioration liée aux intempéries.</p>
+    <h2 class="text-2xl font-bold text-white mt-8 mb-4">3. Maîtriser le stock et le BFR : éviter l'argent immobilisé</h2>
+    <p>Un parc ou un dépôt chargé de références qui tournent peu immobilise du cash et expose aux dégradations, à la casse ou à l'obsolescence.</p>
     <ul class="list-disc pl-6 space-y-2 my-4">
-      <li><strong>Identifier la longue traîne et les références mortes :</strong> Analysez précisément les rotations de stock sur les 6 derniers mois. Bloquez immédiatement les réapprovisionnements automatiques sur les références à faible rotation (tuiles spécifiques, aménagement extérieur haut de gamme). Pour dimensionner vos seuils d'alerte sans bloquer de cash, reportez-vous aux bonnes pratiques de <a href="/blog/calculer-stock-securite-fournisseur-rupture" class="text-cyan-400 hover:underline font-medium">calcul de stock de sécurité fournisseur</a>.</li>
-      <li><strong>Basculer sur du Juste-à-Temps et du Drop-Shipping négocié :</strong> Pour les grosses commandes de chantier ou les matériaux très volumineux (armatures, tuiles, blocs béton), exigez de vos fournisseurs une livraison directe sur le chantier de l'artisan sans passage par votre parc, en supprimant les frais de rupture de charge.</li>
+      <li><strong>Calibrer les seuils de réapprovisionnement :</strong> distinguez les références à forte rotation des articles plus lents et appliquez la méthode de <a href="/blog/calculer-stock-securite-fournisseur" style="color: #38bdf8; text-decoration: underline;">calcul du stock de sécurité fournisseur</a> pour garder un matelas utile sans sur-stocker.</li>
+      <li><strong>Adapter le mode de livraison :</strong> selon les références et les chantiers, arbitrez entre stockage au dépôt, livraison directe ou approvisionnement fractionné pour limiter les manutentions inutiles.</li>
     </ul>
 
-    <h2 class="text-2xl font-bold text-white mt-8 mb-4">4. Digitaliser les achats pour traquer les fuites invisibles</h2>
-    <p>Quand l'activité est forte, la gestion manuelle ou approximative masque les incohérences. En période de crise, ces petits écarts mis bout à bout représentent plusieurs dizaines de milliers d'euros perdus :</p>
+    <h2 class="text-2xl font-bold text-white mt-8 mb-4">4. Traquer les fuites invisibles sur les réceptions et factures</h2>
+    <p>Dans le négoce, de petits écarts répétés finissent par peser lourd sur la marge nette :</p>
     <ul class="list-disc pl-6 space-y-2 my-4">
-      <li><strong>Erreurs de facturation non détectées :</strong> Écarts entre le prix négocié sur le bon de commande et le prix appliqué sur la facture reçue du fabricant. En cas de litige ou de reliquat à la livraison, appliquez rigoureusement les principes de notre guide sur la <a href="/blog/gestion-litiges-fournisseurs-factures-reliquats" class="text-cyan-400 hover:underline font-medium">gestion des litiges fournisseurs</a> pour obtenir vos avoirs.</li>
-      <li><strong>Frais de transport et pénalités cachés :</strong> Contrôler l'application stricte des franco de port négociés pour éviter d'absorber des coûts de livraison imprévus qui ruinent la marge nette de la commande.</li>
+      <li><strong>Écarts de facturation, manquants et reliquats :</strong> vérifiez systématiquement la correspondance entre commande, réception et facture, et appliquez notre méthode de <a href="/blog/gestion-litiges-fournisseurs-factures-reliquats" style="color: #38bdf8; text-decoration: underline;">gestion des litiges fournisseurs, factures et reliquats</a> pour obtenir les avoirs ou régularisations nécessaires.</li>
+      <li><strong>Frais annexes et sécurité des flux :</strong> contrôlez les frais de transport ou conditions particulières et sécurisez vos procédures face aux <a href="/blog/arnaques-fournisseurs-virements-pme-comment-proteger-achats" style="color: #38bdf8; text-decoration: underline;">fraudes aux faux fournisseurs et virements</a>.</li>
     </ul>
 
-    <!-- Bloc d'appel à l'action (CTA) BuyLogic -->
     <div class="my-12 p-8 rounded-2xl bg-linear-to-r from-cyan-950/80 to-slate-900 border border-cyan-500/30 text-center">
-      <h3 class="text-2xl font-bold text-white mb-3">Reprenez le contrôle de vos marges avec BuyLogic</h3>
-      <p class="text-slate-300 mb-6 max-w-2xl mx-auto">Pilotez vos tarifs fournisseurs, automatisez vos rapprochements de factures et purgez vos stocks dormants depuis une seule plateforme centralisée taillée pour les PME.</p>
+      <h3 class="text-2xl font-bold text-white mb-3">Reprenez le contrôle de vos achats et de vos stocks avec BuyLogic</h3>
+      <p class="text-slate-300 mb-6 max-w-2xl mx-auto">Centralisez vos commandes, suivez vos réceptions et repérez plus facilement les écarts et stocks dormants depuis un outil conçu pour les PME.</p>
       <a href="/register" class="inline-block bg-cyan-400 text-slate-950 font-bold px-8 py-3 rounded-xl hover:bg-cyan-300 transition-colors shadow-lg shadow-cyan-400/20">
-        Découvrir nos offres d'abonnement
+        Découvrir BuyLogic
       </a>
     </div>
 
+    <h2 class="text-2xl font-bold text-white mt-12 mb-6">Foire Aux Questions (FAQ)</h2>
+
+    <div class="space-y-6 text-slate-200">
+      <div class="rounded-xl border border-white/10 bg-slate-900/60 p-6">
+        <h3 class="text-xl font-semibold text-white mb-3">Pourquoi agir sur les achats quand les ventes ralentissent ?</h3>
+        <p class="text-base text-slate-300 leading-relaxed">
+          Parce que baisser les prix à la vente réduit directement la marge sur chaque commande, alors que mieux contrôler les stocks, les délais, les reliquats et les écarts de facturation protège la marge existante et la trésorerie.
+        </p>
+      </div>
+
+      <div class="rounded-xl border border-white/10 bg-slate-900/60 p-6">
+        <h3 class="text-xl font-semibold text-white mb-3">Par où commencer pour assainir ses stocks en négoce ?</h3>
+        <p class="text-base text-slate-300 leading-relaxed">
+          Commencez par identifier les références à rotation lente qui immobilisent de la trésorerie et recalculez vos seuils d'alerte à partir des délais réels de livraison et de la consommation moyenne.
+        </p>
+      </div>
+    </div>
+
     <h2 class="text-2xl font-bold text-white mt-8 mb-4">Conclusion</h2>
-    <p>Le ralentissement du marché BTP n'est pas une fatalité pour le négoce de matériaux. C'est l'opportunité de professionnaliser d'urgence sa chaîne d'approvisionnement. En remplaçant la fuite en avant commerciale par une stratégie d'achats rigoureuse, mesurée et digitalisée, vous sécurisez vos marges aujourd'hui et vous préparez un modèle considérablement plus rentable pour demain.</p>
+    <p>Un contexte BTP plus tendu impose de faire preuve de rigueur là où l'entreprise a la main : sur le suivi des commandes, des réceptions, des stocks et des écarts. En structurant ces points clés, vous protégez vos marges au quotidien et posez des bases plus saines pour la suite.</p>
   `,
 };

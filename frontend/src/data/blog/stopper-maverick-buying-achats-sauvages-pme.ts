@@ -1,91 +1,89 @@
 import type { Article } from "../../types/Article";
 
 export const article: Article = {
-    slug: "stopper-maverick-buying-achats-sauvages-pme",
-    title: "Achats sauvages en PME : Comment stopper le 'Maverick Buying' qui plombe vos marges",
-    description: "Quand les collaborateurs commandent hors contrat ou sans validation, les coûts s'envolent. Découvrez la méthode concrète pour reprendre le contrôle sans bureaucratiser le terrain.",
-    date: "18 Octobre 2026",
-    category: "Gestion & Contrôle",
-    readTime: "8 min de lecture",
-    content: `
+  slug: "stopper-maverick-buying-achats-sauvages-pme",
+  title:
+    "Achats sauvages en PME : Comment stopper le 'Maverick Buying' qui plombe vos marges",
+  description:
+    "Quand les collaborateurs commandent hors circuit ou sans validation, les coûts s'éparpillent. Méthode concrète pour cadrer les achats sans alourdir le terrain.",
+  date: "18 Octobre 2026",
+  category: "Gestion & Contrôle",
+  readTime: "8 min de lecture",
+  content: `
     <p class="text-lg text-slate-300 leading-relaxed font-medium">
-      Dans 8 PME sur 10, une scène se répète au quotidien : un chef de chantier achète du matériel en urgence au magasin du coin au prix fort, ou un responsable marketing souscrit un abonnement SaaS avec la carte de l'entreprise. C'est le phénomène du <strong>Maverick Buying</strong> (ou "achats sauvages").
+      Dans beaucoup de PME, la même scène revient régulièrement : un responsable ou un chef de chantier achète une fourniture en urgence au point de vente du coin sans commande préalable, ou un collaborateur règle un outil ou un service en direct. C'est ce qu'on appelle le <strong>Maverick Buying</strong> (ou achats hors circuit / achats sauvages).
     </p>
 
-    <!-- Encadré Résumé -->
     <div class="my-8 rounded-2xl border border-cyan-500/30 bg-cyan-950/30 p-6 backdrop-blur-sm">
       <h4 class="text-lg font-bold text-cyan-400 mb-2 flex items-center gap-2">
         <span>💡</span> En résumé : Qu'est-ce que le Maverick Buying ?
       </h4>
       <p class="text-sm text-slate-300 leading-relaxed">
-        Il désigne l'ensemble des dépenses professionnelles effectuées par des employés en dehors des procédures d'achat établies, des cadres contractuels négociés ou des catalogues fournisseurs référencés.
+        Il désigne les achats professionnels réalisés en dehors des circuits, règles de validation ou fournisseurs référencés prévus dans l'entreprise.
       </p>
     </div>
 
-    <h2 class="text-2xl font-bold text-white mt-8 mb-4">1. L'impact financier et opérationnel invisible</h2>
-    
+    <h2 class="text-2xl font-bold text-white mt-8 mb-4">1. L'impact opérationnel et financier des achats hors cadre</h2>
+
     <p>
-      À première vue, acheter une fourniture à 80 € sans bon de commande ne semble pas dramatique. Pourtant, accumulées sur un exercice comptable, ces dérives génèrent un surcoût massif pour la PME :
+      Pris isolément, un achat rapide hors circuit paraît anodin. Mis bout à bout sur l'année, ces écarts créent plusieurs points de friction :
     </p>
 
     <ul class="list-disc pl-6 space-y-2 text-slate-300">
-      <li><strong>Perte de levier de négociation :</strong> En dispersant vos volumes chez 15 fournisseurs au lieu de les concentrer chez 2 partenaires, vous perdez vos remises quantitatives.</li>
-      <li><strong>Explosion des frais administratifs :</strong> Le traitement comptable d'une facture isolée coûte en moyenne entre 45 € et 70 € en temps de saisie, relance et validation.</li>
-      <li><strong>Risques de non-conformité :</strong> Absence de garanties contractuelles, doublons de licençonnage logiciel et litiges sur les conditions de paiement.</li>
+      <li><strong>Dispersion des volumes :</strong> multiplier les achats ponctuels chez des fournisseurs non référencés dilue votre poids de négociation et complique le suivi des conditions tarifaires.</li>
+      <li><strong>Surcharge administrative :</strong> une facture isolée ou incomplète demande souvent plus de temps de vérification, de classement ou de rapprochement qu'une commande cadrée.</li>
+      <li><strong>Moins de visibilité sur les stocks et réceptions :</strong> quand une commande passe hors circuit habituel, il est plus difficile de tracer ce qui a été reçu, de gérer un éventuel <a href="/blog/gestion-litiges-fournisseurs-factures-reliquats" style="color: #38bdf8; text-decoration: underline;">reliquat ou litige fournisseur</a> et de mettre à jour le <a href="/blog/calculer-stock-securite-fournisseur" style="color: #38bdf8; text-decoration: underline;">stock de sécurité</a>.</li>
     </ul>
 
-    <h2 class="text-2xl font-bold text-white mt-8 mb-4">2. Pourquoi vos équipes évitent-elles le circuit officiel ?</h2>
+    <h2 class="text-2xl font-bold text-white mt-8 mb-4">2. Pourquoi les équipes contournent parfois le circuit officiel ?</h2>
 
     <p>
-      Les collaborateurs n'agissent presque jamais par mauvaise volonté. Ils recherchent avant tout de la <strong>fluidité et de la rapidité</strong>. Si valider un bon de commande demande des signatures lourdes et des jours d'attente, l'opérationnel privilégiera toujours le raccourci direct.
+      Les achats hors circuit viennent rarement d'une mauvaise intention : ils répondent souvent à un besoin de <strong>rapidité et de simplicité</strong> sur le terrain. Si faire valider une commande demande trop d'étapes ou prend trop de temps, l'équipe cherchera naturellement le chemin le plus court.
     </p>
 
-    <!-- Encadré Alerte -->
     <div class="my-8 rounded-xl border border-amber-500/30 bg-amber-500/5 p-6 text-slate-200">
       <div class="flex items-center gap-2 font-bold text-amber-400 mb-2 text-lg">
         <span>⚡</span> Le piège classique en PME :
       </div>
       <p class="text-base sm:text-lg leading-relaxed">
-        Vouloir contrer les achats sauvages en imposant un contrôle ultra-rigide. Résultat : vous paralysez l'activité terrain et poussez vos collaborateurs à masquer leurs achats dans des notes de frais génériques.
+        Répondre aux achats hors cadre par un circuit de validation trop lourd : cela ralentit le terrain et encourage les contournements au lieu de les réduire.
       </p>
     </div>
 
-    <h2 class="text-2xl font-bold text-white mt-8 mb-4">3. Le plan d'action en 3 étapes pour reprendre la main</h2>
+    <h2 class="text-2xl font-bold text-white mt-8 mb-4">3. Un plan d'action pragmatique en 3 étapes</h2>
 
-    <p>Pour structurer vos achats sans alourdir le quotidien de vos équipes, voici la marche à suivre :</p>
+    <p>Pour cadrer les achats sans bloquer l'activité quotidienne, appuyez-vous sur des règles simples :</p>
 
     <ol class="list-decimal pl-6 space-y-2 text-slate-300">
-      <li><strong>Fixer un seuil de tolérance agile :</strong> Ne traitez pas une commande de consommables à 30 € de la même manière qu'un investissement machine de 15 000 €. Mettez en place une validation automatique instantanée pour les petits montants.</li>
-      <li><strong>Proposer un catalogue fermé pré-négocié :</strong> Mettez à disposition de vos équipes une liste restreinte de fournisseurs partenaires aux tarifs négociés et franco de port.</li>
-      <li><strong>Digitaliser le workflow :</strong> Utiliser une plateforme moderne permet d'unifier les demandes et d'approuver les commandes en un clic. Pour aller plus loin sur la sécurisation globale, lisez notre article sur les <a href="/blog/faux-fournisseurs-rib-modifies-arnaques-president-pme" style="color: #38bdf8; text-decoration: underline;">arnaques aux faux RIB et la protection des virements</a>.</li>
+      <li><strong>Adapter le niveau de contrôle aux montants :</strong> toutes les dépenses n'appellent pas le même niveau de validation ; gardez des règles fluides pour le courant et plus strictes pour les engagements importants.</li>
+      <li><strong>Clarifier les fournisseurs et références habituels :</strong> donnez à l'équipe des repères clairs sur les partenaires et produits référencés, tout en gardant la main sur la <a href="/blog/mesurer-performance-fournisseur-indicateur-otif-pme" style="color: #38bdf8; text-decoration: underline;">performance fournisseur (OTIF)</a> et l'équilibre des <a href="/blog/negoce-materiaux-crise-achats-sauvent-marge" style="color: #38bdf8; text-decoration: underline;">marges à l'achat</a>.</li>
+      <li><strong>Centraliser le suivi et sécuriser les contrôles :</strong> regroupez vos demandes, commandes et réceptions dans un outil clair, et maintenez une vigilance forte contre les <a href="/blog/arnaques-fournisseurs-virements-pme-comment-proteger-achats" style="color: #38bdf8; text-decoration: underline;">fraudes aux faux fournisseurs et virements</a>.</li>
     </ol>
 
-    <!-- FAQ Section -->
     <h2 class="text-2xl font-bold text-white mt-12 mb-6">Foire Aux Questions (FAQ)</h2>
 
     <div class="space-y-6 text-slate-200">
       <div class="rounded-xl border border-white/10 bg-slate-900/60 p-6">
-        <h3 class="text-xl font-semibold text-white mb-3">Comment identifier le Maverick Buying dans ma comptabilité ?</h3>
+        <h3 class="text-xl font-semibold text-white mb-3">Comment repérer les achats hors circuit dans une PME ?</h3>
         <p class="text-base text-slate-300 leading-relaxed">
-          Il se repère facilement en analysant la dispersion de vos factures : un grand nombre de fournisseurs uniques avec de faibles montants annuels, souvent associés à des libellés de notes de frais atypiques ou des achats en direct par carte bancaire d'entreprise.
+          Repérez les factures ponctuelles chez des fournisseurs peu fréquents, les achats sans bon de commande préalable ou les dépenses répétées hors des circuits habituels de commande et de réception.
         </p>
       </div>
 
       <div class="rounded-xl border border-white/10 bg-slate-900/60 p-6">
-        <h3 class="text-xl font-semibold text-white mb-3">Doit-on sanctionner les collaborateurs qui achètent hors réseau ?</h3>
+        <h3 class="text-xl font-semibold text-white mb-3">Comment réduire le Maverick Buying sans ralentir le terrain ?</h3>
         <p class="text-base text-slate-300 leading-relaxed">
-          Rarement une bonne solution. La sanction braque les équipes. Mieux vaut comprendre pourquoi la solution officielle était trop complexe à utiliser et simplifier le parcours d'achat interne.
+          En rendant le circuit normal rapide et accessible sur le terrain, en définissant des seuils clairs et en expliquant l'intérêt du suivi (éviter les doublons, les ruptures et les litiges).
         </p>
       </div>
     </div>
 
-    <!-- CTA Final -->
     <div class="mt-10 rounded-2xl border border-white/10 bg-slate-900 p-8 text-center">
-      <h3 class="text-xl font-bold text-white mb-3">Besoin de sécuriser vos flux d'achats ?</h3>
-      <p class="text-base text-slate-300 mb-4">Découvrez comment BuyLogic centralise vos demandes et élimine les dépenses hors cadre.</p>
+      <h3 class="text-xl font-bold text-white mb-3">Besoin de clarifier vos flux d'achats ?</h3>
+      <p class="text-base text-slate-300 mb-4">Centralisez vos commandes et réceptions pour gagner en visibilité avec BuyLogic.</p>
       <a href="/login" class="inline-block rounded-xl bg-cyan-400 px-6 py-3 text-base font-bold text-slate-950 transition hover:bg-cyan-300">
         Essayer BuyLogic &rarr;
       </a>
     </div>
-  `
+  `,
 };
